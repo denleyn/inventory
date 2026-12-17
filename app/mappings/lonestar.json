@@ -1,0 +1,14 @@
+{
+  "slug": "lonestar",
+  "name": "Lone Star Fleet Services",
+  "date_format": "%d-%b-%Y",
+  "columns": {
+    "Item #": "part_number",
+    "Item Name": "description",
+    "Stock": "quantity",
+    "Cost (USD)": "unit_cost",
+    "List Price": "retail_price",
+    "Modified": "last_updated",
+    "Location": "location"
+  }
+}

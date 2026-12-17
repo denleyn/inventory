@@ -1,0 +1,14 @@
+{
+  "slug": "northside",
+  "name": "Northside Auto Parts",
+  "date_format": "%m/%d/%Y",
+  "columns": {
+    "SKU": "part_number",
+    "Description": "description",
+    "Qty On Hand": "quantity",
+    "Unit Cost": "unit_cost",
+    "Retail Price": "retail_price",
+    "Last Updated": "last_updated",
+    "Bin": "location"
+  }
+}

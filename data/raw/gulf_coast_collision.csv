@@ -1,0 +1,25 @@
+part_number,part_name,quantity,cost,price,updated,supplier
+cf-3201,Cabin Air Filter,2,6.59,17.63,2026-11-06,PartsDirect
+sp-4001,Spark Plug Iridium,17,5.10,12.73,2026-12-08,AutoSource
+sp-4002,Spark Plug Copper,twelve,1.91,5.38,2026-11-06,AutoSource
+wb-5001,Wiper Blade 22in,31,5.36,15.67,2026-10-27,Delta Wholesale
+wb-5002,Wiper Blade 26in,29,6.28,17.63,2026-11-28,PartsDirect
+bt-6001,Battery Group 24F,8,90.64,166.59,2026-11-15,Delta Wholesale
+bt-6002,Battery Group 35,35,84.46,156.79,2026-10-09,PartsDirect
+al-7001,Alternator Remanufactured,37,98.88,215.59,2026-10-23,Delta Wholesale
+st-7101,Starter Motor Remanufactured,25,76.22,176.39,2026-10-31,AutoSource
+tb-8001,Timing Belt Kit,8,53.56,,2026-10-12,PartsDirect
+wp-8101,Water Pump,5,31.93,83.29,2026-12-10,AutoSource
+th-8201,Thermostat 195F,9,6.95,19.59,2026-09-27,AutoSource
+rd-8301,Radiator Aluminum,27,121.54,274.39,2026-10-01,AutoSource
+hl-9001,Headlight Bulb H11,24,9.17,24.49,2026-10-29,Delta Wholesale
+  HL-9002  ,Headlight Bulb 9005,29,8.65,23.51,2026-10-10,PartsDirect
+cv-9101,CV Axle Front,35,59.74,137.19,2026-12-15,Delta Wholesale
+tr-9201,Tie Rod End,7,14.94,38.21,2026-09-20,Delta Wholesale
+sh-9301,Strut Assembly Front,17,81.37,186.19,2026-09-25,PartsDirect
+fp-9401,Fuel Pump Module,7,250.00,161.69,2026-11-09,PartsDirect
+o2-9501,Oxygen Sensor Downstream,10,22.66,58.79,2026-10-19,AutoSource
+ct-9601,Coolant 50/50 Gallon,16,9.53,21.55,2026-10-13,AutoSource
+mo-9701,Motor Oil 5W-30 5qt,32,18.03,32.33,2026-12-03,Delta Wholesale
+tf-9801,ATF Dexron VI Quart,19,6.39,13.71,2026-09-26,Delta Wholesale
+sb-9901,Serpentine Belt,38,15.71,39.19,2026-11-21,AutoSource

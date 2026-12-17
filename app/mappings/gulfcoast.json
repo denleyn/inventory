@@ -1,0 +1,14 @@
+{
+  "slug": "gulfcoast",
+  "name": "Gulf Coast Collision Supply",
+  "date_format": "%Y-%m-%d",
+  "columns": {
+    "part_number": "part_number",
+    "part_name": "description",
+    "quantity": "quantity",
+    "cost": "unit_cost",
+    "price": "retail_price",
+    "updated": "last_updated",
+    "supplier": "location"
+  }
+}
